@@ -1,2 +1,2 @@
 # Obtaining
-Can be found in Pillager Outposts
+Can be found in chests of Pillager Outposts
