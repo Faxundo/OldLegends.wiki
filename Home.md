@@ -1,2 +1,2 @@
 # Swords
-* Emerald Mourning
+* [Emerald Mourning](https://github.com/Faxundo/OldLegends/wiki/Emerald-Mourning)
