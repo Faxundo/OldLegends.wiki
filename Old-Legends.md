@@ -1,1 +1,2 @@
-Welcome to the OldLegends wiki!
+# Swords
+* Emerald Mourning
