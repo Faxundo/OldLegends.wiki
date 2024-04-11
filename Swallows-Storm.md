@@ -1,10 +1,10 @@
 Added in 2.0.0
 
 # Obtaining
-Can be found in the chests of a the Ancient Cities
+Can be found in the chests in Ancient Cities
 
 # Repair
-With a [Sky Rune](Runes.md).
+With a [Sky Rune](Runes).
 
 # Abilities 
 

@@ -1,10 +1,10 @@
 Added in 1.0.0
 
 # Obtaining
-Can be found in chests of Pillager Outposts
+Can be found in the chests in Pillager Outposts
 
 # Repair
-With a [Death Rune](Runes.md).
+With a [Death Rune](Runes).
 
 # Abilities
 ### Emerald Revenge

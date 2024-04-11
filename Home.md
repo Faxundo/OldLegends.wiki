@@ -11,5 +11,5 @@ Wiki of the Old Legends Mod.
 * [Emerald Mourning](Emerald-Mourning)
 ## Shields
 * [Swallows Storm](Swallows-Storm)
-## PickAxe
+## Pickaxe
 * [Flutter Echo](Flutter-Echo)

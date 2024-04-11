@@ -1,10 +1,10 @@
 Added in 3.0.0
 
 # Obtaining
-Can be found in chests of Abandoned Mineshaft
+Can be found in the chests in Abandoned Mineshaft
 
 # Repair
-With a [Time Rune](Runes.md).
+With a [Time Rune](Runes).
 
 # Abilities 
 ### Echo Mine
