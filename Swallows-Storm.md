@@ -3,12 +3,15 @@ Added in 2.0.0
 # Obtaining
 Can be found in the chests of a the Ancient Cities
 
+# Repair
+With a [Sky Rune](Runes.md).
+
 # Abilities 
 
 ### Storm Energy
 The shield can accumulate "Storm Charges". 
 Obtaining 1 charge when block a direct attack of a Living Entity.
-During a thunder storm, can attract Lightning Bolts and recharge completely.
+During a thunderstorm, can attract Lightning Bolts and recharge completely.
 
 ### Refreshing Electroshock
 If you block when your Health is below 50% and you have all Storm Charges, you recover health.

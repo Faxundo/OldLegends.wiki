@@ -1,16 +1,15 @@
-# Awake
-All items of Old Legends can Awake and reveal his true potential.
+Wiki of the Old Legends Mod.
 
-This is accomplished by placing the item on a smithing table with a "Awakening Upgrade" and "End Extract".
+# Changelogs
+* [Changelogs](Changelogs.md)
 
-To craft the **Awakening Upgrade** you need one Pale Gem and 4 Netherite Ingots.
-
-The **Pale Gem** can be found with the archeology mechanic vanilla.
-
-Finally, for obtain the **End Extract** you need kill the End Dragon and every time it dies drops the item.
-
+# Mechanics
+* [Awake](Awake.md)
+* [Reliquary](Reliquary.md)
 
 ## Swords
-* [Emerald Mourning](https://github.com/Faxundo/OldLegends/wiki/Emerald-Mourning)
+* [Emerald Mourning](Emerald-Mourning.md)
 ## Shields
-* [Swallows Storm](https://github.com/Faxundo/OldLegends/wiki/Swallows-Storm)
+* [Swallows Storm](Swallows-Storm.md)
+## PickAxe
+* [Flutter Echo](Flutter-Echo.md)
