@@ -1,15 +1,15 @@
 Wiki of the Old Legends Mod.
 
 # Changelogs
-* [Changelogs](Changelogs.md)
+* [Changelogs](Changelogs)
 
 # Mechanics
-* [Awake](Awake.md)
-* [Reliquary](Reliquary.md)
+* [Awake](Awake)
+* [Reliquary](Reliquary)
 
 ## Swords
-* [Emerald Mourning](Emerald-Mourning.md)
+* [Emerald Mourning](Emerald-Mourning)
 ## Shields
-* [Swallows Storm](Swallows-Storm.md)
+* [Swallows Storm](Swallows-Storm)
 ## PickAxe
-* [Flutter Echo](Flutter-Echo.md)
+* [Flutter Echo](Flutter-Echo)
