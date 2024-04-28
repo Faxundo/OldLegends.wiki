@@ -14,11 +14,21 @@
 ## 3.0.0
 * New Mechanic: Reliquary.
 * New Item: Reliquary Blueprint.
-* New Weapon/Tool: Flutter Echo
+* New Unique Item: Flutter Echo
 * New Rune: Time Rune.
-* Now the Sniffer can dig Runes with its raining.
+* Now the Sniffer can dig Runes when raining.
 * Changes in Weights of Pale Gem. It should be weirder.
 * Now the Runes can be obtained and used for repair the old legends items.
 * Now the Storm Energy of Swallows Storm Awake works correctly. Before gave 1 charge instead 2.
-* More lyfecicles changes.
+* More lifecycles changes.
 * The texture of Runes has been changed.
+## 4.0.0
+* New Structure: Forest Hut. Has 2 variants: one what spawn in forest and other what spawn in taigas.
+* New 9 Items: Blank Rune, Blank Blueprint, Death Rune Page, Time Rune Page, Sky Rune Page, Reliquary Page, Emerald Mourning Page, Swallows Storm Page, Flutter Echo Page
+* The Book of The Legends now can be obtained into the Forest Hut.
+* Now Reliquary need tool to break and is immune to explosions.
+* Now the projectile of Flutter Echo has more duration in relation the amount counts of targets.
+* Fixed the crash when use Flutter Echo Awake ability and closed the server before what echo block disappear.
+* Echo Block now appear in the creative inventory tab.
+* The Reliquary now accept golden and diamonds tools, weapons and armor.
+* Now you can found pages of Old Legends items in the cartographer structure of villages.
