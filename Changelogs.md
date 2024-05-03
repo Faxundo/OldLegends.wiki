@@ -25,6 +25,7 @@
 ## 4.0.0
 * New Structure: Forest Hut. Has 2 variants: one what spawn in forest and other what spawn in taigas.
 * New 9 Items: Blank Rune, Blank Blueprint, Death Rune Page, Time Rune Page, Sky Rune Page, Reliquary Page, Emerald Mourning Page, Swallows Storm Page, Flutter Echo Page
+* New Enchantment: Vengeance.
 * The Book of The Legends now can be obtained into the Forest Hut.
 * Now Reliquary need tool to break and is immune to explosions.
 * Now the projectile of Flutter Echo has more duration in relation the amount counts of targets.
@@ -32,3 +33,5 @@
 * Echo Block now appear in the creative inventory tab.
 * The Reliquary now accept golden and diamonds tools, weapons and armor.
 * Now you can found pages of Old Legends items in the cartographer structure of villages.
+* The velocity of Mourning Mob increase of 0.3 to 0.8.
+* Emerald Mourning Awake: Time of Revenge now summon 4 mobs instead 3.

@@ -17,5 +17,8 @@ Wiki of the Old Legends Mod.
 ## Pickaxe
 * [Flutter Echo](Flutter-Echo)
 
+## Enchantments
+* [Vengeance](Vengeance-Enchantment.md)
+
 ## Structures
 * [Forest Hut](Forest-Hut.md)
