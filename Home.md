@@ -1,3 +1,4 @@
+![Old Legends Title](../resources/presentation/old_legends_title.png)
 Wiki of the Old Legends Mod.
 
 # Changelogs
@@ -6,10 +7,11 @@ Wiki of the Old Legends Mod.
 # Mechanics
 * [Awake](Awake)
 * [Reliquary](Reliquary)
-* [Book Of The Legends](Book-Of-The-Legends.md)
+* [Book Of The Legends](Book-Of-The-Legends)
+* [Rune Table](Rune-Table)
 
 ## Other Items
-* [Runes](Runes.md)
+* [Runes](Runes)
 ## Swords
 * [Emerald Mourning](Emerald-Mourning)
 ## Shields
@@ -18,7 +20,7 @@ Wiki of the Old Legends Mod.
 * [Flutter Echo](Flutter-Echo)
 
 ## Enchantments
-* [Vengeance](Vengeance-Enchantment.md)
+* [Vengeance](Vengeance-Enchantment)
 
 ## Structures
-* [Forest Hut](Forest-Hut.md)
+* [Forest Hut](Forest-Hut)

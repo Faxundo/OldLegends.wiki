@@ -8,6 +8,7 @@ You can obtain runes through:
 * Reliquary
 * Sniffer Digging
 * Archeology
+Or craft them in the Rune Table.
 
 # Use
 For now, only they serve for repair Old Legends Items.

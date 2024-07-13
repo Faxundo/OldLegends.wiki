@@ -7,7 +7,7 @@ Only can be used in Swords.
 
 # Obtaining
 
-
+Only in 4.0.0 version: You put Emerald Mourning in the Crafting Table and convert into a Vengeance Page.
 
 # What do?
 
