@@ -39,7 +39,9 @@ Only sparkly items can be used in the reliquary and each one has a value:
 * Golden Carrot: -1
 * Diamond: +1
 * Gold Ingot: +2
-* Amethyst Shard: +3
+* Diamond Weapons, Tools and Armor: +2
+* Amethyst Shard: +3 
+* Golden Weapons, Tools and Armor: +3
 * Diamond Block: +4
 * Golden Apple: +5
 * Gold Block: +6
