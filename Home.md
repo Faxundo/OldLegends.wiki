@@ -1,4 +1,4 @@
-![Old Legends Title](../resources/presentation/old_legends_title.png)
+![Old Legends Title](https://github.com/Faxundo/OldLegends/blob/master/src/main/resources/presentation/old_legends_title.png)
 Wiki of the Old Legends Mod.
 
 # Changelogs
