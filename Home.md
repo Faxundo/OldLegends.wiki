@@ -9,6 +9,7 @@ Wiki of the Old Legends Mod.
 * [Reliquary](Reliquary)
 * [Book Of The Legends](Book-Of-The-Legends)
 * [Rune Table](Rune-Table)
+* [Forgotten Enchantments](Forgotten-Enchantment)
 
 ## Other Items
 * [Runes](Runes)
@@ -18,9 +19,6 @@ Wiki of the Old Legends Mod.
 * [Swallows Storm](Swallows-Storm)
 ## Pickaxe
 * [Flutter Echo](Flutter-Echo)
-
-## Enchantments
-* [Vengeance](Vengeance-Enchantment)
 
 ## Structures
 * [Forest Hut](Forest-Hut)
