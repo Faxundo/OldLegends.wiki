@@ -9,7 +9,6 @@ Wiki of the Old Legends Mod.
 * [Reliquary](Reliquary)
 * [Book Of The Legends](Book-Of-The-Legends)
 * [Rune Table](Rune-Table)
-* [Forgotten Enchantments](Forgotten-Enchantment)
 
 ## Other Items
 * [Runes](Runes)

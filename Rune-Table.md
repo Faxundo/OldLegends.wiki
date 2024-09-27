@@ -24,12 +24,6 @@ Put a Blank Rune into a middle slot and later follow one of these patterns:
 
 ![Crafting Time Rune](https://github.com/Faxundo/OldLegends/blob/master/src/main/resources/presentation/craft_time_rune.png)
 
-## Craft Enchantments
-Put a Book into a middle slot and latter put as many runes as enchantment level you want
-
-### Vengeance Enchantment
-Use Death Runes.
-
 # Boost
 ![Rune Table Boosted](https://github.com/Faxundo/OldLegends/blob/master/src/main/resources/presentation/rune_table_boosted.png)
 

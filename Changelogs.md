@@ -56,3 +56,4 @@
 * The Reliquary now is unbreakable if is locked.
 * All enchantments have been deleted.
 * Improvements in how works the rune table.
+* Fabric Shield Lib no longer needed
