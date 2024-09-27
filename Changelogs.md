@@ -40,3 +40,20 @@
 * Now you can found pages of Old Legends items in the cartographer structure of villages.
 * The velocity of Mourning Mob increase of 0.3 to 0.8.
 * Emerald Mourning Awake: Time of Revenge now summon 4 mobs instead 3.
+## 5.0.0
+* Update to 1.21.1 minecraft version
+* The Book of The Legends now have a little description about his usage and indicate amount of pages was have and missing.
+* The echo ore generation of Flutter Echo now is incompatible with Silk Touch. 
+* The echo ores now it's compatible with modded ores if they use vanilla tags.
+* The echo ores now use vanilla loot table. Before used a custom loot table.
+* Fixed the error when add a new page to Book of The Legends advise two messages.
+* Little changes for texts and translations.
+* Added advancements
+* Sparkle items for Reliquary now use tags.
+* Echo Ability now works fine on servers.
+* Added compatibility with Mythic Metals.
+* The lock particle now should be disappeared with reliquary.
+* The Reliquary now is unbreakable if is locked.
+* All enchantments have been deleted.
+* Improvements in how works the rune table.
+* Fabric Shield Lib no longer needed
