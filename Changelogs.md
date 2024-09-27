@@ -55,3 +55,4 @@
 * The lock particle now should be disappeared with reliquary.
 * The Reliquary now is unbreakable if is locked.
 * All enchantments have been deleted.
+* Improvements in how works the rune table.
