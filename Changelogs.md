@@ -57,3 +57,9 @@
 * All enchantments have been deleted.
 * Improvements in how works the rune table.
 * Fabric Shield Lib no longer needed
+## 5.1.0
+* Fixed the spawn and loot of Forest Huts
+* Added new job for the villagers using Rune Table: Wise
+* Now the Rune Table has a limit for been placed, in relation on how many villagers and wise in certain radius.
+* New structure for plains villages: Longhouse.
+* New effect: Bane of the Village.

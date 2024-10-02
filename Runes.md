@@ -8,6 +8,7 @@ You can obtain runes through:
 * Reliquary
 * Sniffer Digging
 * Archeology
+* Wise Villager
 Or craft them in the Rune Table.
 
 # Use

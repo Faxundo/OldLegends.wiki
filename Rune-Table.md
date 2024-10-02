@@ -4,10 +4,13 @@ You need 2 Amethyst Shard, 1 Pale Gem, 4 Cobbled Deepslate and 2 Gold Ingot and 
 ![Crafting of Rune Table](https://github.com/Faxundo/OldLegends/blob/master/src/main/resources/presentation/craft_rune_table.png)
 
 # Use
-You can craft Runes and Enchantments. For boths you need the pages within Book of the Legends.
+You can craft Runes. For that you need the pages within Book of the Legends.
 First of all, put the Book of the Legends into first slot of the left.
 
 Only in 4.0.0 version: You can craft rune page putting one rune into crafting table.
+
+## Villagers
+The Rune Table too is a workstation for villagers. These become into a [Sage](Sage)
 
 ## Craft Runes
 Put a Blank Rune into a middle slot and later follow one of these patterns:
